@@ -13,7 +13,8 @@ New-Item -ItemType Directory -Force -Path $AssetsDirectory | Out-Null
 $products = @(
     @{
         id = 'psnwdl'; product = 'PSNWDL'; repository = 'meop/PSNWDL'
-        asset = 'psnwdl-{version}-windows-{arch}-portable.zip'; executable = 'PSNWDL.exe'
+        asset = 'psnwdl-{version}-windows-{arch}.zip'; executable = 'PSNWDL.exe'
+        legacyAsset = 'psnwdl-{version}-windows-{arch}-portable.zip'
         description = 'Browse, download and manage official PlayStation game updates and firmware, with RPCS3 library integration.'
         notes = 'Requires the Microsoft Edge WebView2 Runtime (normally present on Windows 11).'
     },
@@ -46,6 +47,10 @@ foreach ($product in $products) {
     foreach ($arch in @('x64', 'arm64')) {
         $assetName = $product.asset.Replace('{version}', $releaseVersion).Replace('{arch}', $arch)
         $assets = @($release.assets | Where-Object name -CEQ $assetName)
+        if ($assets.Count -eq 0 -and $product.ContainsKey('legacyAsset')) {
+            $assetName = $product.legacyAsset.Replace('{version}', $releaseVersion).Replace('{arch}', $arch)
+            $assets = @($release.assets | Where-Object name -CEQ $assetName)
+        }
         if ($assets.Count -ne 1) { throw "Expected exactly one release asset: $assetName" }
         $asset = $assets[0]
         $expectedUrl = "https://github.com/$($product.repository)/releases/download/$($release.tag_name)/$assetName"

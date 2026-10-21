@@ -26,10 +26,10 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/meop/PSNWDL/releases/download/v$version/psnwdl-$version-windows-x64-portable.zip"
+        "url": "https://github.com/meop/PSNWDL/releases/download/v$version/psnwdl-$version-windows-x64.zip"
       },
       "arm64": {
-        "url": "https://github.com/meop/PSNWDL/releases/download/v$version/psnwdl-$version-windows-arm64-portable.zip"
+        "url": "https://github.com/meop/PSNWDL/releases/download/v$version/psnwdl-$version-windows-arm64.zip"
       }
     }
   }
