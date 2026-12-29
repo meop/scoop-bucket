@@ -1,17 +1,17 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Browse, download and manage official PlayStation game updates and firmware, with RPCS3 library integration.",
   "homepage": "https://github.com/meop/PSNWDL",
   "license": "MIT",
   "notes": "Requires the Microsoft Edge WebView2 Runtime (normally present on Windows 11).",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/meop/PSNWDL/releases/download/v1.2.2/psnwdl-1.2.2-windows-x64.zip",
-      "hash": "87a3e4411bd863f1a194d7a0043342b305515694b33126e8e16dbf83220a260f"
+      "url": "https://github.com/meop/PSNWDL/releases/download/v1.2.3/psnwdl-1.2.3-windows-x64.zip",
+      "hash": "6d7db64a2c42309c9151d5b3aff08bc624df4daa03be733f165cf6e5f22abc48"
     },
     "arm64": {
-      "url": "https://github.com/meop/PSNWDL/releases/download/v1.2.2/psnwdl-1.2.2-windows-arm64.zip",
-      "hash": "981689786832e0efbfa0ed20dbe3e7d3acae0fdcc7b6d7edcaa13d697e9ec487"
+      "url": "https://github.com/meop/PSNWDL/releases/download/v1.2.3/psnwdl-1.2.3-windows-arm64.zip",
+      "hash": "692c67cad428f7992649342a1b89a5ca8f670f574a5fc412812e7c36e2b458db"
     }
   },
   "shortcuts": [
