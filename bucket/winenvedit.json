@@ -1,17 +1,17 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Edit Windows user and system environment variables with path management, import/export and undo history.",
   "homepage": "https://github.com/meop/WinEnvEdit",
   "license": "MIT",
   "notes": "Requires Windows 11 or later.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/meop/WinEnvEdit/releases/download/v1.2.0/WinEnvEdit-x64.zip",
-      "hash": "4ab5be64498fdd670682151b2cfca3226bb920dac479982ca0a899e54539507f"
+      "url": "https://github.com/meop/WinEnvEdit/releases/download/v1.2.1/WinEnvEdit-x64.zip",
+      "hash": "77fbcc37f2146904ba875152c23b5090de75b98e0413810cc57883bf9b06374a"
     },
     "arm64": {
-      "url": "https://github.com/meop/WinEnvEdit/releases/download/v1.2.0/WinEnvEdit-arm64.zip",
-      "hash": "9c1d1b758a784f35fc531e233b31c771379be6002db7190fe69dc5dca66b6143"
+      "url": "https://github.com/meop/WinEnvEdit/releases/download/v1.2.1/WinEnvEdit-arm64.zip",
+      "hash": "7329b1d5258f4d6db369b07be882645904f559e8641e8649736e38f04bce0217"
     }
   },
   "shortcuts": [
